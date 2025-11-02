@@ -1,0 +1,14 @@
+
+.card {
+    border: 5px solid red;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    flex: 1 1 auto;
+    margin-top: 50px;
+    width: 380px;
+}
+
+    
+
+

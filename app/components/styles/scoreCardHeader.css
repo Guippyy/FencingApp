@@ -1,0 +1,9 @@
+
+
+
+.container {
+    display: flex;
+    border: 1px solid greenyellow;
+    width: 1000px;
+    height: 100px;
+}

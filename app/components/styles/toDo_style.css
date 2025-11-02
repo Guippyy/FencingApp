@@ -1,0 +1,19 @@
+.div_todo {
+
+    border: 1px solid white;
+    text-align: center;
+    padding: 40px;
+    margin: 40px;
+
+}
+.grid-container-list { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-gap: 20px; 
+    border: 1px solid black; 
+} 
+.grid-child-list { 
+    margin: 10px; 
+    border: 1px solid red; 
+}
+

@@ -1,0 +1,13 @@
+.big_box {
+    border: 5px solid blue;
+    display: flex;
+    margin-top: 50px;
+        justify-content: space-around;
+      flex-wrap: wrap;
+}
+
+.row {
+    
+
+}
+

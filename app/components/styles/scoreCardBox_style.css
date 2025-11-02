@@ -1,0 +1,111 @@
+.box {
+
+    border: 1px solid gray;
+        color: black !important;
+
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* Linkerbovenhoek (lege header) */
+.first {
+  background-color: #bcd4ff;
+  height: 40px;
+  width: 120px;
+  font-weight: bold;
+}
+
+/* Koprij: fencer nummers */
+.number {
+  background-color: #cde3ff;
+  height: 40px;
+  width: 50px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Eerste kolom: fencer namen */
+.name {
+  background-color: #edc7d1;
+  border: 0.5px solid gray;
+  height: 50px;
+  width: 120px;
+  font-weight: 500;
+  text-align: left;
+}
+
+/* Normale scorecel */
+.high {
+  background-color: #fff;
+  height: 50px;
+  width: 50px;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.high:hover {
+  background-color: #eef6ff;
+}
+
+/* Zelfduel (donkergrijs blokje) */
+.low {
+  background-color: #444;
+  height: 50px;
+  width: 50px;
+}
+
+/* ====== Inputs ====== */
+/*.input-high,
+.input-low,
+.input-name,
+.input-number,
+.input-first {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+*/
+.input-high,
+.input-low,
+.input-name,
+.input-number,
+.input-first {
+  width: 100%;
+  height: 100%;
+
+  outline: none;
+  text-align: center;
+  font-size: 14px;
+  font-family: inherit;
+  color: black;
+}
+
+/* Donkere (zelfduel) input onzichtbaar maken */
+.input-low {
+  background-color: #444;
+}
+
+/* ====== Responsiviteit ====== */
+@media (max-width: 768px) {
+  .box.name {
+    width: 120px;
+    font-size: 12px;
+  }
+
+  .number,
+  .high,
+  .low {
+    width: 40px;
+    height: 40px;
+    font-size: 12px;
+  }
+
+
+}
+
+
+
+

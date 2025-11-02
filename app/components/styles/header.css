@@ -1,0 +1,69 @@
+/* Algemene header stijl */
+.header {
+  position: fixed;            /* Altijd bovenaan */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background-color: #111;     /* Donkere achtergrond */
+  border-bottom: 1px solid #333;
+  z-index: 1000;
+}
+
+/* Binnenste container voor flex layout */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+/* Logo */
+.header-logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Navigatie */
+.header-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.header-nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.header-nav a:hover {
+  color: #fff;
+}
+
+/* Rechterkant */
+.header-right .header-btn {
+  background-color: transparent;
+  border: 1px solid #444;
+  color: #ccc;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.header-right .header-btn:hover {
+  background-color: #333;
+  color: #fff;
+  border-color: #666;
+}
+
+/* Zorg dat je content onder de header begint */
+main, .main-content {
+  padding-top: 64px;
+}
+
